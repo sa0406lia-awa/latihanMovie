@@ -4,6 +4,7 @@ namespace App\Services;
 
 use App\Repositories\Interfaces\MovieRepositoryInterface;
 
+// Service layer for handling movie business logic
 class MovieService
 {
     protected $movieRepository;
