@@ -5,6 +5,9 @@ namespace App\Providers;
 use Illuminate\Pagination\Paginator;
 use Illuminate\Support\ServiceProvider;
 
+use App\Repositories\Interfaces\MovieRepositoryInterface;
+use App\Repositories\Eloquent\MovieRepository;
+
 class AppServiceProvider extends ServiceProvider
 {
     /**
@@ -12,7 +15,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
-        //
+        $this->app->bind(MovieRepositoryInterface::class, MovieRepository::class);
     }
 
     /**
